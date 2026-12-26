@@ -3,7 +3,7 @@
 
 .photop-right { /* portrait 3x4 image to the right */
   float: right;
-  width: 25%;
+  width: 40%;
   height: auto;
   margin: 0 0 1rem 1rem;
   box-shadow: 8px 8px 10px 4px var(--shadow); /* right and bottom shadow, blur, spread and colour */
@@ -26,7 +26,7 @@
   float: right;
   width: 40%;
   height: auto;
-  margin: 0 1rem 1rem 1rem;
+  margin: 0 0 1rem 1rem;
   box-shadow: 8px 8px 10px 4px var(--shadow); /* right and bottom shadow, blur, spread and colour */
 }
 .box {
